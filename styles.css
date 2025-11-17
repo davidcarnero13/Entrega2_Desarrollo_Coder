@@ -9,6 +9,10 @@ html {
 body {
     font-family: roboto, sans-serif;
     margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 120vh;
 }
 
 h1 {font-size: 3.5em;}
@@ -107,6 +111,9 @@ header a:hover {
 #quienes-somos .contenedor {
     text-align: center;
     padding: 100px 12px;
+    background: rgb(30,30,30);
+    color: rgb(128, 208, 128);
+    width: 100%;
 }
 
 #registrate {
@@ -118,7 +125,6 @@ header a:hover {
 #registrate .contenedor {
     text-align: center;
     padding: 150px 20px;
-
 }
 
 #registrate p {
@@ -164,6 +170,8 @@ header a:hover {
 #caracteristicas .contenedor {
     text-align: center;
     padding: 200px 12px;
+    background-color: rgb(128, 208, 128);
+
 }
 
 #caractersticas li {
@@ -171,24 +179,7 @@ header a:hover {
     font-weight: bold;
 }
 
-#proximamente{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    background-color: rgb(30,30,30);
-    color: green;
-    height: 80vh;
-}
 
-#proximamente h2{
-    font-size: 9vw;
-}
-
-#proximamente button{
-    font-size: 5vw;
-}
 
 footer{
     background-color: black;
@@ -240,13 +231,6 @@ footer .contenedor{
         padding: 15px;
     }
 
-    #proximamente h2{
-        font-size: 3em;
-    }
-
-    #proximamente button{
-        font-size: 2em;
-    };
 
     footer .contenedor{
         justify-content: flex-end;
